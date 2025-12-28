@@ -14,4 +14,7 @@ There are options to compile python.
 Python is garbage collected.
 
 It is dynamically typed.Most statically typed languages are compiled languages.
-Dynamic typing allows the variable to change during its lifetime and gives error during runtime. Dynamic typing gives flexibility, eg duck typing
+Dynamic typing allows the variable to change during its lifetime and gives error during runtime. Dynamic typing gives flexibility, eg duck typing.
+
+Python Documentation: docs.python.org/3/library/index.html
+
